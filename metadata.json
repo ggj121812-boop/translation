@@ -1,0 +1,8 @@
+
+{
+  "name": "SilverLink: Senior-Friendly Travel Interpreter",
+  "description": "A high-contrast, large-button bidirectional translator designed for seniors. Uses Gemini Live API for instant speech-to-speech translation between Korean and English.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
